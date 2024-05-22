@@ -1,12 +1,17 @@
 package edu.ntnu.idatt2003.mappevurderingprog2.models;
 
 /**
- * The JuliaTransform class implements the Transform2D interface and represents a Julia set transformation.
+ * The JuliaTransform class implements the Transform2D interface and
+ * represents a Julia set transformation.
  * The transformation involves substituting the complex number with the square root of the
  * difference between the complex number and a given point.
  */
 public class JuliaTransform implements Transform2D {
+
+  // The point used in the transformation
   private final Complex point;
+
+  // The sign used in the transformation
   private final int sign;
 
   /**
@@ -23,10 +28,20 @@ public class JuliaTransform implements Transform2D {
     this.sign = sign;
   }
 
+  /**
+   * Gets the point used in the transformation.
+   *
+   * @return the point used in the transformation
+   */
   public Complex getPoint() {
     return point;
   }
 
+  /**
+   * Gets the sign used in the transformation.
+   *
+   * @return the sign used in the transformation
+   */
   public int getSign() {
     return sign;
   }
@@ -53,7 +68,6 @@ public class JuliaTransform implements Transform2D {
     if (sign == -1) {
       subtracted = new Complex(-subtracted.getX0(), -subtracted.getX1());
     }
-
     return subtracted;
   }
 }
