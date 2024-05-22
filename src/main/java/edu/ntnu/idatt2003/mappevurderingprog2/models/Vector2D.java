@@ -2,7 +2,8 @@ package edu.ntnu.idatt2003.mappevurderingprog2.models;
 
 /**
  * This class represents a 2D vector and provides methods for vector addition and subtraction.
- * The class encapsulates the x0 and x1 components of the vector, representing the x and y coordinates of the vector.
+ * The class encapsulates the x0 and x1 components of the vector,
+ * representing the x and y coordinates of the vector.
  */
 public class Vector2D {
 
@@ -14,7 +15,7 @@ public class Vector2D {
 
   /**
    * Constructs a Vector2D object with the given x0 and x1 components.
-
+   *
    * @param x0 The component along the x-axis
    * @param x1 The component along the y-axis
    */
@@ -25,7 +26,7 @@ public class Vector2D {
 
   /**
    * Returns the value of the x0 component of the vector.
-
+   *
    * @return the x0 component of the vector
    */
   public double getX0() {
@@ -34,7 +35,7 @@ public class Vector2D {
 
   /**
    * Returns the value of the x1 component of the vector.
-
+   *
    * @return the x1 component of the vector
    */
   public double getX1() {
@@ -43,7 +44,7 @@ public class Vector2D {
 
   /**
    * Adds another 2D vector to this vector and returns the result as a new vector.
-
+   *
    * @param other the vector to be added to this vector
    * @return a new vector that is the result of the addition
    */
@@ -56,7 +57,7 @@ public class Vector2D {
 
   /**
    * Subtracts another 2D vector from this vector and returns the result as a new vector.
-
+   *
    * @param other the vector to be subtracted from this vector
    * @return a new vector that is the result of the subtraction
    */

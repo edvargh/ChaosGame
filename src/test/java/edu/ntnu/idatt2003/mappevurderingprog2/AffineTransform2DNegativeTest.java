@@ -5,8 +5,14 @@ import edu.ntnu.idatt2003.mappevurderingprog2.models.Matrix2x2;
 import edu.ntnu.idatt2003.mappevurderingprog2.models.Vector2D;
 import org.junit.jupiter.api.Test;
 
+/**
+ * The AffineTransform2DNegativeTest class contains negative test cases for the AffineTransform2D class.
+ */
 public class AffineTransform2DNegativeTest {
 
+  /**
+   * Tests the AffineTransform2D constructor with a null matrix argument.
+   */
   @Test
   public void affineTransform2DConstructorNegativeTest1() {
     Matrix2x2 matrix = new Matrix2x2(1, 0, 0, 1);
@@ -18,6 +24,9 @@ public class AffineTransform2DNegativeTest {
     }
   }
 
+  /**
+   * Tests the AffineTransform2D constructor with a null vector argument.
+   */
   @Test
   public void affineTransform2DConstructorNegativeTest2() {
     Matrix2x2 matrix = new Matrix2x2(1, 0, 0, 1);
@@ -29,6 +38,9 @@ public class AffineTransform2DNegativeTest {
     }
   }
 
+  /**
+   * Tests the getMatrix method with incorrect assertions.
+   */
   @Test
   public void getMatrixNegativeTest() {
     Matrix2x2 matrix = new Matrix2x2(1, 0, 0, 1);
@@ -40,6 +52,9 @@ public class AffineTransform2DNegativeTest {
     assert transform.getMatrix().getA11() != 2;
   }
 
+  /**
+   * Tests the getVector method with incorrect assertions.
+   */
   @Test
   public void getVectorNegativeTest() {
     Matrix2x2 matrix = new Matrix2x2(1, 0, 0, 1);
@@ -49,6 +64,9 @@ public class AffineTransform2DNegativeTest {
     assert transform.getVector().getX1() != 2;
   }
 
+  /**
+   * Tests the transform method with a null vector argument.
+   */
   @Test
   public void transformNegativeTest() {
     Matrix2x2 matrix = new Matrix2x2(1, 0, 0, 1);
